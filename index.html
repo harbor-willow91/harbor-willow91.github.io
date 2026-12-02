@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白马体育直播_白马体育在线观看视频_白马体育赛事高清直播平台</title>
+<meta name="description" content="白马体育直播官方网站，提供足球、篮球、网球等全球赛事在线观看视频与高清直播服务，汇聚专业解说与企业原创内容生态，打造值得信赖的体育视频社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1f33'/%3E%3Cpath d='M20 44V20h9c7 0 11 3.6 11 9.4 0 4.1-2.2 7-5.8 8.3L41 44h-7.4l-5.2-6.8H27V44z' fill='%235df2c0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1622;
+  --bg-2:#101f30;
+  --panel:#14273a;
+  --panel-2:#183048;
+  --ink:#eef5fb;
+  --ink-2:#a9bdd0;
+  --line:rgba(255,255,255,.09);
+  --brand:#5df2c0;
+  --brand-2:#38c9a0;
+  --accent:#ff7a59;
+  --warn:#ffd166;
+  --radius:16px;
+  --shadow:0 18px 44px rgba(0,0,0,.4);
+  --max:1180px;
+  --headerH:64px;
+  --annH:42px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1100px 520px at 82% -8%, rgba(93,242,192,.14), transparent 62%),
+    radial-gradient(900px 460px at 4% 4%, rgba(255,122,89,.10), transparent 58%),
+    linear-gradient(180deg,#0b1622 0%,#0c1926 60%,#0a1420 100%);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.28;font-weight:750;letter-spacing:.2px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+.section{padding:56px 0;scroll-margin-top:calc(var(--headerH) + var(--annH) + 14px)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.section-head h2{font-size:clamp(21px,2.6vw,29px)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brand);font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--brand);display:inline-block;border-radius:2px}
+.sub{color:var(--ink-2);font-size:14.5px;max-width:52ch}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;
+  padding:11px 20px;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:14px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04202a;box-shadow:0 10px 26px rgba(93,242,192,.26)}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16);color:var(--ink)}
+.btn-ghost:hover{background:rgba(255,255,255,.11)}
+.btn-sm{padding:7px 14px;font-size:12.5px}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700;background:rgba(93,242,192,.13);color:var(--brand);border:1px solid rgba(93,242,192,.3)}
+.tag.warm{background:rgba(255,122,89,.14);color:#ff9b80;border-color:rgba(255,122,89,.32)}
+.tag.cool{background:rgba(120,180,255,.14);color:#9cc7ff;border-color:rgba(120,180,255,.3)}
+/* ========== 吸顶：公告 + 页头 ========== */
+.sticky-shell{position:sticky;top:0;z-index:80}
+.announce{
+  background:linear-gradient(90deg,#123b34,#123047 55%,#1a2a44);
+  border-bottom:1px solid rgba(93,242,192,.2);
+  min-height:var(--annH);
+  display:flex;align-items:center;
+}
+.announce .wrap{display:flex;align-items:center;gap:14px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.announce .live-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(255,122,89,.7);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,122,89,0)}100%{box-shadow:0 0 0 0 rgba(255,122,89,0)}}
+.announce-label{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--brand);flex:none}
+.announce-list{display:flex;gap:22px;flex-wrap:wrap;font-size:12.8px;color:#d5e6f2;overflow:hidden}
+.announce-list li{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.announce-list li b{color:#fff;font-weight:700}
+.announce-list li span{color:var(--brand);font-weight:800}
+header.site{
+  background:rgba(10,21,33,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:18px;min-height:var(--headerH)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;letter-spacing:.4px;flex:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--brand),#2a8f74);display:grid;place-items:center;color:#04202a;font-weight:900;font-size:16px;flex:none}
+.logo small{display:block;font-size:9.5px;letter-spacing:.28em;color:var(--ink-2);font-weight:700;line-height:1}
+nav.links{display:flex;align-items:center;gap:4px;margin-left:10px;flex-wrap:wrap}
+nav.links a{padding:8px 13px;border-radius:9px;font-size:14px;color:#cfe0ee;font-weight:600;transition:.18s}
+nav.links a:hover{background:rgba(93,242,192,.1);color:var(--brand)}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;transition:.2s}
+.search:focus-within{border-color:rgba(93,242,192,.55);background:rgba(93,242,192,.07)}
+.search input{background:none;border:0;outline:none;color:var(--ink);font-size:13.5px;width:158px}
+.search input::placeholder{color:#7f95a9}
+.search button{border:0;background:var(--brand);color:#04202a;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:800}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);width:40px;height:38px;font-size:17px}
+.search-hint{font-size:12px;color:var(--warn);min-height:0;margin-top:6px;display:none}
+.search-hint.show{display:block;padding-left:6px}
+/* ========== HERO ========== */
+.hero{padding:52px 0 20px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.5px;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:8px;background:rgba(93,242,192,.18);border-radius:4px;z-index:-1}
+.hero-lead{color:#c6d8e7;font-size:16px;max-width:56ch}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(93,242,192,.1);border:1px solid rgba(93,242,192,.3);color:var(--brand);font-size:12.5px;font-weight:800;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
+.hero-stats b{display:block;font-size:clamp(20px,2.4vw,26px);color:var(--brand);font-weight:900;letter-spacing:.4px}
+.hero-stats span{font-size:12.5px;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;border:1px solid rgba(93,242,192,.22);box-shadow:var(--shadow);background:#0e1d2d}
+.hero-visual .play-badge{
+  position:absolute;left:20px;bottom:20px;display:flex;align-items:center;gap:10px;
+  background:rgba(6,18,26,.78);backdrop-filter:blur(8px);border:1px solid rgba(93,242,192,.3);
+  padding:9px 16px;border-radius:999px;font-size:12.5px;font-weight:700
+}
+.hero-visual .play-badge i{width:22px;height:22px;border-radius:50%;background:var(--brand);display:grid;place-items:center;color:#04202a;font-style:normal;font-size:10px}
+.hero-float{
+  position:absolute;right:-8px;top:-16px;background:#11283c;border:1px solid var(--line);
+  border-radius:14px;padding:10px 14px;font-size:12px;box-shadow:var(--shadow);z-index:2
+}
+.hero-float b{color:var(--brand)}
+/* ========== 通用卡片 ========== */
+.card{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+/* ========== 焦点内容 ========== */
+.focus-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
+.focus-main{overflow:hidden;border-radius:18px}
+.focus-main .meta{padding:20px 22px}
+.focus-main h3{font-size:21px;margin:10px 0}
+.focus-main p{color:var(--ink-2);font-size:14px}
+.focus-side{display:grid;gap:14px}
+.mini-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:13px;align-items:center}
+.mini-item .thumb{border-radius:11px;overflow:hidden;aspect-ratio:16/10}
+.mini-item h4{font-size:14.5px;margin-bottom:5px}
+.mini-item p{font-size:12.5px;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mini-item .row{display:flex;gap:8px;align-items:center;font-size:11.5px;color:#8ba3b8;margin-top:5px}
+/* ========== 视频列表 ========== */
+.video-list{display:grid;gap:12px}
+.video-row{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;
+  padding:16px 20px;transition:border-color .18s,transform .18s,background .18s
+}
+.video-row:hover{border-color:rgba(93,242,192,.4);transform:translateX(3px);background:rgba(93,242,192,.05)}
+.video-row h4{font-size:16px;margin-bottom:6px}
+.video-row .desc{font-size:13px;color:var(--ink-2);max-width:78ch}
+.video-row .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.video-meta{font-size:12px;color:#8ba3b8;margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.video-meta i{font-style:normal;color:var(--brand)}
+.row-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);color:#cfe0ee;font-size:12px;font-weight:600;transition:.16s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.on{border-color:var(--accent);color:var(--accent);background:rgba(255,122,89,.12)}
+.icon-btn.saved{border-color:var(--warn);color:var(--warn);background:rgba(255,209,102,.1)}
+/* 三列卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vcard{overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.vcard:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.34)}
+.vcard .cover{aspect-ratio:16/9;position:relative}
+.vcard .body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vcard h4{font-size:15.5px}
+.vcard p{font-size:13px;color:var(--ink-2)}
+.vcard .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:#8ba3b8}
+/* ========== 品牌介绍 / 解析 ========== */
+.intro-band{display:grid;grid-template-columns:1.3fr .7fr;gap:26px;align-items:stretch}
+.intro-copy{padding:26px}
+.intro-copy p{color:#c2d5e4;font-size:14.6px;margin-top:14px}
+.intro-side{display:grid;gap:14px}
+.stat-tile{padding:20px;border-radius:14px;background:linear-gradient(150deg,rgba(93,242,192,.14),rgba(93,242,192,.03));border:1px solid rgba(93,242,192,.22)}
+.stat-tile b{font-size:26px;color:var(--brand);font-weight:900;display:block}
+.stat-tile span{font-size:12.5px;color:var(--ink-2)}
+/* 解析长文 */
+.analysis{display:grid;gap:22px}
+.analysis article{padding:24px 26px}
+.analysis h3{font-size:18px;color:#fff;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.analysis h3::before{content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+.analysis p{color:#bcd0e0;font-size:14.4px;margin-top:8px;text-align:justify}
+.analysis p + p{margin-top:10px}
+/* ========== 专题 ========== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.topic{padding:20px;display:flex;flex-direction:column;gap:12px}
+.topic .status{font-size:11.5px;font-weight:800;color:var(--brand)}
+.topic h4{font-size:16.5px}
+.topic p{font-size:13px;color:var(--ink-2)}
+.topic ul{display:grid;gap:8px;margin-top:2px}
+.topic li{font-size:12.8px;color:#c6d8e7;display:flex;gap:8px;align-items:flex-start;padding-left:2px}
+.topic li::before{content:"›";color:var(--brand);font-weight:900;line-height:1.5}
+/* ========== 作者矩阵 ========== */
+.author-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.author{padding:20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;transition:.2s}
+.author:hover{border-color:rgba(93,242,192,.45)}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:900;color:#062028;flex:none}
+.avatar.a1{background:linear-gradient(140deg,#5df2c0,#2a8f74)}
+.avatar.a2{background:linear-gradient(140deg,#ffd166,#ff9b52)}
+.avatar.a3{background:linear-gradient(140deg,#9cc7ff,#5d8bff)}
+.avatar.a4{background:linear-gradient(140deg,#ff9b80,#ff5d8f)}
+.author h4{font-size:15px}
+.author .field{font-size:12px;color:var(--brand);font-weight:700}
+.author .nums{font-size:11.5px;color:#8ba3b8}
+.author p{font-size:12.4px;color:var(--ink-2);text-align:left;line-height:1.65}
+.author .btn-sm{margin-top:4px}
+/* ========== 榜单 ========== */
+.rank-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.rank-tab{padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:13px;font-weight:700;color:#c4d6e5;transition:.16s}
+.rank-tab.active{background:var(--brand);border-color:var(--brand);color:#04202a}
+.rank-list{display:grid;gap:10px}
+.rank-item{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 16px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.rank-item .no{font-weight:900;font-size:18px;color:#6f8ba3;text-align:center}
+.rank-item:nth-child(1) .no{color:var(--warn)}
+.rank-item:nth-child(2) .no{color:#cfd9e2}
+.rank-item:nth-child(3) .no{color:#e0a37c}
+.rank-item h4{font-size:14.5px}
+.rank-item .s{font-size:12px;color:#8ba3b8;margin-top:2px}
+.rank-item .val{font-size:13px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* ========== 评价 ========== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment{padding:18px 20px;display:flex;flex-direction:column;gap:9px}
+.comment .who{display:flex;align-items:center;gap:10px}
+.comment .who .mini-av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900;background:linear-gradient(140deg,#2a8f74,#5df2c0);color:#062028;flex:none}
+.comment .who small{color:#8ba3b8;font-size:11.5px;display:block}
+.comment .who b{font-size:13.5px}
+.comment .stars{color:var(--warn);font-size:12px;letter-spacing:2px}
+.comment p{font-size:13.4px;color:#c6d8e7}
+.comment .quote{font-size:14.5px;color:#e6f1f9;border-left:3px solid var(--brand);padding-left:12px}
+/* ========== 企业动态 / 合作 / FAQ ========== */
+.news-list{display:grid;gap:10px}
+.news-item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:flex-start;padding:15px 18px}
+.news-item time{font-size:12px;color:var(--brand);font-weight:800;white-space:nowrap;padding-top:2px}
+.news-item h4{font-size:14.5px;margin-bottom:3px}
+.news-item p{font-size:12.8px;color:var(--ink-2)}
+.partner-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{padding:18px 14px;text-align:center;font-size:13.5px;font-weight:800;color:#cfe0ee;letter-spacing:.5px;display:flex;flex-direction:column;gap:4px;align-items:center;transition:.18s}
+.partner:hover{color:var(--brand);border-color:rgba(93,242,192,.4)}
+.partner small{font-size:10.5px;color:#7f95a9;font-weight:600;letter-spacing:.1em}
+.faq{display:grid;gap:10px}
+details{padding:15px 20px;border-radius:13px;background:rgba(255,255,255,.045);border:1px solid var(--line)}
+details[open]{border-color:rgba(93,242,192,.35);background:rgba(93,242,192,.06)}
+summary{cursor:pointer;font-weight:700;font-size:14.5px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:900;font-size:17px;transition:.2s}
+details[open] summary::after{content:"−"}
+details p{margin-top:10px;font-size:13.4px;color:#bcd0e0}
+/* 投稿 */
+.submit-band{padding:30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;background:linear-gradient(120deg,rgba(93,242,192,.14),rgba(24,48,72,.5))}
+.submit-band h2{font-size:clamp(19px,2.4vw,25px);margin-bottom:8px}
+.submit-band p{font-size:13.6px;color:#c6d8e7;max-width:62ch}
+.submit-actions{display:flex;gap:10px;flex-wrap:wrap}
+/* ========== Footer ========== */
+footer.site{border-top:1px solid var(--line);background:#08121c;padding:44px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer.site h4{font-size:13.5px;margin-bottom:12px;color:#fff;letter-spacing:.06em}
+footer.site li{font-size:13px;color:#96adc0;margin-bottom:8px}
+footer.site li a:hover{color:var(--brand)}
+footer.site .about{font-size:13px;color:#96adc0;margin-top:12px;max-width:34ch}
+.foot-bottom{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#7f95a9}
+/* ========== Toast & Modal ========== */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:200;
+  background:rgba(8,26,34,.95);border:1px solid rgba(93,242,192,.5);color:#e8f7f2;
+  padding:11px 22px;border-radius:999px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.25s
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(4,12,18,.72);backdrop-filter:blur(4px);z-index:190;display:none;align-items:center;justify-content:center;padding:22px}
+.modal-mask.open{display:flex}
+.modal{background:#0f2130;border:1px solid rgba(93,242,192,.28);border-radius:18px;padding:26px;max-width:520px;width:100%;box-shadow:var(--shadow)}
+.modal h3{font-size:19px;margin-bottom:10px}
+.modal p{font-size:13.6px;color:#bcd0e0;margin-bottom:16px}
+.modal label{display:block;font-size:12.5px;color:var(--ink-2);margin:10px 0 6px}
+.modal input,.modal textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);font:inherit;font-size:13.5px;outline:none}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand)}
+.modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+#backTop{
+  position:fixed;right:22px;bottom:26px;z-index:120;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#04202a;border:0;font-size:18px;font-weight:900;display:none;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(93,242,192,.35)
+}
+#backTop.show{display:flex}
+/* ========== 响应式 ========== */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .intro-band{grid-template-columns:1fr}
+  .focus-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-grid{grid-template-columns:1fr 1fr}
+  .author-row{grid-template-columns:1fr 1fr}
+  .partner-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:#0d1c29;border-bottom:1px solid var(--line);padding:12px 22px 18px;flex-direction:column;align-items:stretch;gap:2px}
+  nav.links.open{display:flex}
+  .burger{display:block}
+  nav.links a{padding:11px 12px}
+}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  .section{padding:42px 0}
+  .hero{padding:36px 0 10px}
+  .hero-stats{gap:10px}
+  .grid-3,.grid-2,.topic-grid,.comment-grid,.author-row,.partner-grid,.foot-grid{grid-template-columns:1fr}
+  .video-row{grid-template-columns:1fr;gap:12px}
+  .row-actions{justify-content:flex-start}
+  .mini-item{grid-template-columns:84px minmax(0,1fr)}
+  .submit-band{grid-template-columns:1fr}
+  .rank-item{grid-template-columns:32px minmax(0,1fr) auto;gap:10px}
+  .search input{width:110px}
+  .announce-list{gap:14px}
+  .hero-float{position:static;display:inline-block;margin-bottom:10px}
+  .foot-bottom{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="announce" role="region" aria-label="最新公告">
+    <div class="wrap">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span class="announce-label">官方发布</span>
+      <ul class="announce-list">
+        <li><b>11月26日</b> 欧冠小组赛第5轮全程高清直播已上线 <span>观看</span></li>
+        <li><b>11月25日</b> 「冬训计划」原创纪录片第一集发布 <span>新片</span></li>
+        <li><b>11月24日</b> 城市业余篮球挑战赛报名通道开启 <span>报名</span></li>
+      </ul>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="logo" href="#top" aria-label="白马体育直播首页">
+          <span class="logo-mark">白</span>
+          <span>白马体育直播<small>WHITE HORSE SPORTS</small></span>
+        </a>
+        <nav class="links" id="navLinks" aria-label="主导航">
+          <a href="#videos">赛事视频</a>
+          <a href="#analysis">品牌解析</a>
+          <a href="#topics">专题企划</a>
+          <a href="#creators">创作者</a>
+          <a href="#ranking">数据榜单</a>
+          <a href="#reviews">用户口碑</a>
+          <a href="#faq">帮助中心</a>
+        </nav>
+        <div class="nav-tools">
+          <div class="search">
+            <input id="searchInput" type="search" placeholder="搜索赛事 / 球队 / 作者" aria-label="站内搜索">
+            <button type="button" id="searchBtn">搜索</button>
+          </div>
+          <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <div class="search-hint" id="searchHint" role="status"></div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">● 官方网站 · 企业级赛事视频平台</span>
+        <h1 id="heroTitle">白马体育直播<em>在线观看视频</em></h1>
+        <p class="hero-lead">
+          作为深耕体育内容领域的视频品牌，白马体育直播官方网站为球迷与创作者搭建高品质的赛事内容生态，
+          提供足球、篮球、网球、赛车等项目的原创高清直播与回放视频，让每一场比赛都被完整记录。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#videos">进入直播大厅</a>
+          <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">作者投稿入口</button>
+        </div>
+        <div class="hero-stats">
+          <div><b data-count="1286">1286</b><span>累计直播场次</span></div>
+          <div><b data-count="486">486</b><span>签约与入驻创作者</span></div>
+          <div><b data-count="97">97%</b><span>赛事回放完整率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-float"><b>LIVE</b> 欧冠小组赛 · 第2节进行中</div>
+        <div class="frame">
+          <svg viewBox="0 0 640 400" role="img" aria-label="白马体育直播赛事演播厅主视觉，绿色球场与转播机位环绕">
+            <defs>
+              <linearGradient id="heroSky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0f2b3a"/><stop offset="1" stop-color="#0a1723"/>
+              </linearGradient>
+              <linearGradient id="heroTurf" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1f7a5c"/><stop offset="1" stop-color="#0d3f33"/>
+              </linearGradient>
+              <linearGradient id="heroLight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#5df2c0" stop-opacity=".85"/><stop offset="1" stop-color="#5df2c0" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="400" fill="url(#heroSky)"/>
+            <g opacity=".55">
+              <circle cx="80" cy="58" r="2" fill="#8fe8cf"/><circle cx="168" cy="36" r="1.5" fill="#8fe8cf"/>
+              <circle cx="300" cy="52" r="2" fill="#8fe8cf"/><circle cx="452" cy="34" r="1.6" fill="#8fe8cf"/>
+              <circle cx="560" cy="66" r="2" fill="#8fe8cf"/><circle cx="606" cy="120" r="1.4" fill="#8fe8cf"/>
+            </g>
+            <g>
+              <rect x="96" y="44" width="6" height="54" fill="#24455c"/>
+              <rect x="468" y="44" width="6" height="54" fill="#24455c"/>
+              <rect x="78" y="34" width="42" height="12" rx="3" fill="#5df2c0" opacity=".85"/>
+              <rect x="450" y="34" width="42" height="12" rx="3" fill="#5df2c0" opacity=".85"/>
+              <polygon points="78,46 120,46 168,120 30,120" fill="url(#heroLight)" opacity=".28"/>
+              <polygon points="450,46 492,46 540,120 402,120" fill="url(#heroLight)" opacity=".28"/>
+            </g>
+            <ellipse cx="320" cy="330" rx="330" ry="96" fill="url(#heroTurf)"/>
+            <g fill="none" stroke="#a8f6dd" stroke-opacity=".55">
+              <ellipse cx="320" cy="318" rx="196" ry="58"/>
+              <path d="M320 262v112"/>
+              <ellipse cx="320" cy="318" rx="48" ry="15"/>
+            </g>
+            <g fill="#0c1d29" stroke="#5df2c0" stroke-width="2">
+              <rect x="118" y="206" width="86" height="54" rx="8"/>
+              <rect x="436" y="206" width="86" height="54" rx="8"/>
+            </g>
+            <g fill="#5df2c0" opacity=".9">
+              <circle cx="142" cy="222" r="4"/><circle cx="170" cy="222" r="4"/>
+              <circle cx="460" cy="222" r="4"/><circle cx="488" cy="222" r="4"/>
+            </g>
+            <g>
+              <circle cx="320" cy="300" r="16" fill="#f4f8fb"/>
+              <path d="M312 300h16M320 292v16" stroke="#0d3f33" stroke-width="2"/>
+            </g>
+            <g fill="#ff7a59">
+              <circle cx="248" cy="286" r="6"/><circle cx="272" cy="292" r="6"/><circle cx="296" cy="286" r="6"/>
+              <circle cx="344" cy="286" r="6"/><circle cx="368" cy="292" r="6"/><circle cx="392" cy="286" r="6"/>
+            </g>
+            <g>
+              <rect x="26" y="238" width="74" height="12" rx="6" fill="#386c5f" opacity=".55"/>
+              <rect x="26" y="256" width="52" height="10" rx="5" fill="#386c5f" opacity=".4"/>
+              <rect x="540" y="238" width="74" height="12" rx="6" fill="#386c5f" opacity=".55"/>
+              <rect x="562" y="256" width="52" height="10" rx="5" fill="#386c5f" opacity=".4"/>
+            </g>
+            <g fill="#fff" opacity=".92">
+              <rect x="24" y="24" width="86" height="22" rx="6" fill="#ff7a59"/>
+              <text x="34" y="39" font-size="12" font-family="monospace" fill="#fff">● LIVE</text>
+            </g>
+            <text x="24" y="384" font-size="11" font-family="monospace" fill="#7fbfae">WHITE HORSE SPORTS · 4K ULTRA HD</text>
+          </svg>
+        </div>
+        <div class="play-badge"><i>▶</i> 多机位切换 · 6路信号中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频内容：重点大图 + 文字列表 -->
+  <section class="section" id="videos" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Live &amp; Replay</div>
+          <h2 id="videoTitle">赛事直播与在线观看视频精选</h2>
+          <p class="sub">白马体育直播官方网站按赛季节奏更新赛事与专栏，所有视频均采用官方正版信号与专业解说，支持高清回放与片段下载。</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="#topics">全部企划 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="card focus-main">
+          <svg viewBox="0 0 720 405" role="img" aria-label="白马体育直播欧冠小组赛焦点战直播画面，球员在灯光球场中对抗" style="width:100%;aspect-ratio:16/9">
+            <defs>
+              <linearGradient id="f1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0c2333"/><stop offset="1" stop-color="#123a4a"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="405" fill="url(#f1)"/>
+            <g opacity=".28" stroke="#5df2c0" stroke-width="1">
+              <path d="M0 300h720M0 344h720M120 0v405M600 0v405"/>
+            </g>
+            <ellipse cx="360" cy="330" rx="340" ry="82" fill="#12503f" opacity=".9"/>
+            <ellipse cx="360" cy="330" rx="130" ry="30" fill="none" stroke="#a8f6dd" stroke-opacity=".5"/>
+            <g fill="#ff7a59" opacity=".92">
+              <circle cx="270" cy="300" r="13"/><circle cx="300" cy="326" r="13"/><circle cx="240" cy="330" r="13"/>
+            </g>
+            <g fill="#9cc7ff" opacity=".92">
+              <circle cx="452" cy="300" r="13"/><circle cx="482" cy="326" r="13"/><circle cx="422" cy="330" r="13"/>
+            </g>
+            <circle cx="360" cy="330" r="9" fill="#fff"/>
+            <g fill="#dff7ef" opacity=".7">
+              <rect x="60" y="60" width="120" height="10" rx="5"/>
+              <rect x="60" y="80" width="84" height="8" rx="4"/>
+            </g>
+            <g fill="#5df2c0">
+              <rect x="560" y="58" width="100" height="26" rx="13"/>
+            </g>
+            <text x="576" y="76" font-size="13" font-family="monospace" fill="#04202a" font-weight="bold">02:14 第2节</text>
+            <g fill="#fff" opacity=".85" font-family="monospace" font-size="12">
+              <text x="60" y="382">WHITE HORSE · 焦点战 · 4K</text>
+            </g>
+          </svg>
+          <div class="meta">
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <span class="tag">焦点赛事</span><span class="tag cool">足球</span><span class="tag warm">官方正版信号</span>
+            </div>
+            <h3>欧冠小组赛第5轮：白夜竞技 vs 港湾联队 全场回放</h3>
+            <p>白马体育直播多机位联合制作，包含赛前热身、战术板拆解与赛后采访共四个段落，完整呈现攻防转换节奏，适合复盘学习与二创剪辑。</p>
+            <div class="video-meta"><span>播放 <i>32.6万</i></span><span>点赞 <i>1.8万</i></span><span>收藏 <i>6421</i></span><span>解说：陈序</span></div>
+            <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:14px">
+              <a class="btn btn-primary btn-sm" href="#videos">立即在线观看</a>
+              <button class="icon-btn" type="button" data-like>♡ 点赞 <span class="n">1.8万</span></button>
+              <button class="icon-btn" type="button" data-save>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-copy>⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <article class="card mini-item">
+            <div class="thumb">
+              <svg viewBox="0 0 160 100" role="img" aria-label="篮球联赛冠军之夜绝杀三分球集锦封面" style="width:100%;height:100%">
+                <rect width="160" height="100" fill="#3a2a12"/>
+                <circle cx="80" cy="66" r="26" fill="#ffd166" opacity=".85"/>
+                <path d="M52 66h56M80 40v52" stroke="#3a2a12" stroke-width="3"/>
+                <circle cx="118" cy="34" r="9" fill="#ff7a59"/>
+              </svg>
+            </div>
+            <div>
+              <h4>城市篮球联赛冠军之夜：最后2.4秒的三分绝杀</h4>
+              <p>慢放与战术还原双版本剪辑，附球员赛后自述。</p>
+              <div class="row"><span class="tag cool">篮球</span><span>播放 18.2万</span></div>
+            </div>
+          </article>
+          <article class="card mini-item">
+            <div class="thumb">
+              <svg viewBox="0 0 160 100" role="img" aria-label="网球硬地赛场慢镜头解析封面" style="width:100%;height:100%">
+                <rect width="160" height="100" fill="#16324a"/>
+                <ellipse cx="80" cy="78" rx="64" ry="16" fill="#2f6b8a"/>
+                <path d="M30 24c40 18 60 18 100 0" stroke="#9cc7ff" stroke-width="2" fill="none"/>
+                <circle cx="104" cy="40" r="7" fill="#dff7ef"/>
+              </svg>
+            </div>
+            <div>
+              <h4>硬地网球正手发力慢镜头解析</h4>
+              <p>逐帧拆解重心转移与击球点，适合入门进阶。</p>
+              <div class="row"><span class="tag cool">网球</span><span>播放 6.4万</span></div>
+            </div>
+          </article>
+          <article class="card mini-item">
+            <div class="thumb">
+              <svg viewBox="0 0 160 100" role="img" aria-label="赛车夜间耐力赛车载视角视频封面" style="width:100%;height:100%">
+                <rect width="160" height="100" fill="#1a1026"/>
+                <path d="M20 88 Q80 10 140 88" stroke="#ff7a59" stroke-width="6" fill="none" opacity=".9"/>
+                <circle cx="80" cy="52" r="12" fill="#5df2c0" opacity=".9"/>
+                <path d="M0 88h160" stroke="#5d4a6e" stroke-width="3"/>
+              </svg>
+            </div>
+            <div>
+              <h4>夜间耐力赛车载视角：弯心连过三车</h4>
+              <p>同步心率与转速数据叠加，感受真实压力。</p>
+              <div class="row"><span class="tag warm">赛车</span><span>播放 4.9万</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="video-list" style="margin-top:24px">
+        <article class="card video-row">
+          <div>
+            <h4>女排联赛关键局全景回放：第三局25-23的13次平分</h4>
+            <p class="desc">剪辑师按回合标注轮次与站位变化，配合解说复盘每一次调整，是理解排球战术体系的优秀素材。</p>
+            <div class="tags"><span class="tag cool">排球</span><span class="tag">赛事回放</span><span class="tag">战术拆解</span></div>
+            <div class="video-meta"><span>作者：程一扣</span><span>播放 <i>9.7万</i></span><span>点赞 5216</span><span>收藏 2104</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="icon-btn" type="button" data-like>♡ 点赞</button>
+            <button class="icon-btn" type="button" data-save>☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy>⧉ 分享</button>
+          </div>
+        </article>
+        <article class="card video-row">
+          <div>
+            <h4>马拉松赛道跟拍：配速4分30秒的整段呼吸节奏</h4>
+            <p class="desc">从起跑到撞线的一镜到底跟拍，记录了会呼吸的城市与跑者状态，被多位健身创作者引用为节奏参考。</p>
+            <div class="tags"><span class="tag cool">田径</span><span class="tag">城市探索</span><span class="tag warm">治愈影像</span></div>
+            <div class="video-meta"><span>作者：林逐风</span><span>播放 <i>14.3万</i></span><span>点赞 8920</span><span>收藏 3675</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="icon-btn" type="button" data-like>♡ 点赞</button>
+            <button class="icon-btn" type="button" data-save>☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy>⧉ 分享</button>
+          </div>
+        </article>
+        <article class="card video-row">
+          <div>
+            <h4>羽毛球双打轮转失误集锦与纠正示范</h4>
+            <p class="desc">用十二个真实失误回合讲清轮转时机，每条附上正确跑位示意，适合业余球友对照练习。</p>
+            <div class="tags"><span class="tag">羽毛球</span><span class="tag">教程干货</span><span class="tag">实用技巧</span></div>
+            <div class="video-meta"><span>作者：苏小羽</span><span>播放 <i>11.1万</i></span><span>点赞 6042</span><span>收藏 4188</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="icon-btn" type="button" data-like>♡ 点赞</button>
+            <button class="icon-btn" type="button" data-save>☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy>⧉ 分享</button>
+          </div>
+        </article>
+        <article class="card video-row">
+          <div>
+            <h4>青少年足球冬训日记第一周：体能、语言与团队</h4>
+            <p class="desc">跟拍一支U13梯队的完整冬训，记录孩子们的适应过程与教练组的训练设计，真实感强。</p>
+            <div class="tags"><span class="tag warm">亲子成长</span><span class="tag">青训</span><span class="tag">日常记录</span></div>
+            <div class="video-meta"><span>作者：许南教练</span><span>播放 <i>7.8万</i></span><span>点赞 4311</span><span>收藏 1902</span></div>
+          </div>
+          <div class="row-actions">
+            <button class="icon-btn" type="button" data-like>♡ 点赞</button>
+            <button class="icon-btn" type="button" data-save>☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy>⧉ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 + 关键词解析 -->
+  <section class="section" id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Brand Profile</div>
+          <h2 id="analysisTitle">关于白马体育直播：企业简介与关键词解读</h2>
+          <p class="sub">一个以赛事直播为核心的体育视频品牌，如何在内容、技术与社区之间持续运营。</p>
+        </div>
+      </div>
+
+      <div class="intro-band" style="margin-bottom:26px">
+        <div class="card intro-copy">
+          <span class="tag">企业简介</span>
+          <p>
+            白马体育直播官方网站是一家以赛事视频为主营业务的体育内容企业，团队由赛事版权运营、转播技术、内容编辑与社区运营四类人员组成，
+            长期深耕足球、篮球、网球、田径与赛车等垂直领域。平台坚持原创与正版双线并行：一方面采购并转播正规赛事信号，
+            保证高清画质与稳定在线观看体验；另一方面孵化签约创作者，产出战术解析、训练教程、人物访谈与城市运动纪录等精品内容。
+            我们相信体育视频的价值不只在比分，更在于把真实的努力、陪伴与成长记录下来，让观众在观看中获得方法、情绪与力量。
+            从赛前预热到赛后复盘，从专业解说到社区讨论，白马体育直播努力成为用户首选、值得信赖的体育视频平台。
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+            <a class="btn btn-primary btn-sm" href="#videos">浏览精品内容</a>
+            <button class="btn btn-ghost btn-sm" type="button" data-open="submitModal">成为创作者</button>
+          </div>
+        </div>
+        <div class="intro-side">
+          <div class="stat-tile"><b>1286</b><span>累计直播场次，覆盖30余个赛事项目</span></div>
+          <div class="stat-tile"><b>486</b><span>签约与入驻创作者，全年持续产出原创内容</span></div>
+          <div class="stat-tile"><b>97%</b><span>赛事回放完整率，支持高清下载与二创授权</span></div>
+        </div>
+      </div>
+
+      <div class="analysis">
+        <article class="card">
+          <h3>白马体育直播是什么：从赛事信号到视频品牌</h3>
+          <p>
+            很多人第一次接触白马体育直播在线观看视频，是因为一场具体的比赛：可能是凌晨的欧冠淘汰赛，可能是周末下午的城市篮球联赛，
+            也可能是一段被反复转发的绝杀集锦。但当我们把这个名字放到更长的周期里看，它并不只是一个播放地址，
+            而是一个由赛事信号、技术转播、内容生产与社区讨论共同构成的视频品牌。白马体育直播官方网站的定位很明确：
+            以赛事直播为主干，以原创视频为枝叶，以创作者社区为根系，形成可持续生长的内容生态。
+          </p>
+          <p>
+            在赛事侧，平台与多方版权渠道合作，严格按照官方信号规范进行转播，所有直播画面标注来源与场次信息，回放视频保留完整时间轴，
+            避免观众在检索时被碎片化内容误导。在技术侧，转播团队按多机位标准部署，主信号之外提供战术全景机位、替补席机位与数据叠加画面，
+            让不同需求的观众都能找到合适的观看方式。在内容侧，平台将每次赛事拆成赛前前瞻、赛中解说、赛后复盘与人物故事四段叙事，
+            由编辑与创作者协作完成，使一场比赛能够被反复观看、学习与讨论。
+          </p>
+          <p>
+            这种结构决定了白马体育直播不是单纯的流量入口，而更像一个长期运营的体育资料库。对普通球迷而言，它是稳定的观看选择；
+            对教练与运动员而言，它是可检索的战术素材库；对剪辑与解说创作者而言，它是可以合法授权、二次创作的原始素材来源。
+            三者叠加，构成了这个品牌最核心的竞争力：既懂赛事，也懂内容，更懂社区里那些具体的观看需求。
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>为什么“在线观看视频”体验值得被反复打磨</h3>
+          <p>
+            体育视频和影视内容的最大差别在于时效与不可重来。一次进攻只有几秒，一次判罚争议只有几个机位能看清，
+            观众对卡顿、掉帧、音画不同步的容忍度极低。因此白马体育直播把大量精力放在观看体验的细节上：
+            直播前十分钟进行一次链路自检，确认码率与延迟；比赛中根据网络状况自动调整清晰度，优先保证流畅；
+            回放上线时提供章节标记，把进球、暂停、换人、关键判罚拆成可点击节点，让观众不必拖动进度条反复寻找。
+          </p>
+          <p>
+            我们也在视频之外补上了“看得懂”的一层。语言解说之外，平台提供字幕、术语注释与战术图，帮助刚入门的观众理解规则与站位；
+            对进阶观众，则提供数据面板与多机位对照，满足更细的分析需求。这样的分层设计，让同一场比赛可以服务不同水平的用户，
+            也让白马体育直播在线观看视频这件事，从“点开看看”变成了“值得坐下来认真看完”。
+          </p>
+          <p>
+            值得一提的是，平台对内容的完整性有硬性要求：重要赛事必须完整保留全场回放，关键场次同步上线精剪版与战术版，
+            并在显著位置标注时长与语言。观众在检索时可以看到明确的信息，而不是点进去才知道内容是否完整。这种对确定性的坚持，
+            最终沉淀为口碑——很多用户会在社区里主动推荐白马体育直播，理由往往简单得惊人：稳定、清晰、找得到。
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>原创内容与创作者社区：让体育视频更有温度</h3>
+          <p>
+            如果只有赛事直播，一个平台很容易变成冷冰冰的信号中转站。白马体育直播选择用原创内容为它注入温度。
+            平台设有原创内容基金与创作指导计划，签约创作者覆盖战术解析、训练教学、装备测评、城市运动纪录、人物访谈与运动康复科普等方向。
+            每位创作者都需要通过内容规范培训，明确引用来源、授权范围与版权标注方式，避免二次创作触碰边界。
+            我们希望创作者不必在流量与专业之间二选一，而是在清晰的规则下，安心做长期内容。
+          </p>
+          <p>
+            社区是这条链路的终点，也是新的起点。评论区不只是点赞与叫好，而是真实的技战术讨论、训练经验交流与观赛记忆分享。
+            平台每周整理社区讨论中的高频问题，反馈给创作者选题；每月举办一次主题征集，例如“我的一次关键失败”或“冬训日记”，
+            优秀作品会获得首页推荐与创作激励。这种“观看—讨论—创作—再观看”的循环，让白马体育直播的内容生态保持活力，
+            也让更多普通运动爱好者有机会成为记录者。
+          </p>
+          <p>
+            我们始终认为，体育视频最打动人的部分不是华丽特效，而是真实：真实的汗水、真实的失误、真实的坚持。
+            白马体育直播愿意把镜头更多地给到这些瞬间，用专业的技术保障和包容的社区氛围，陪伴每一个认真看比赛、认真运动的人。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 / 企划 -->
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Series</div>
+          <h2 id="topicsTitle">专题企划：围绕赛事与人的长期记录</h2>
+          <p class="sub">白马体育直播的专题以季度为单位推进，每个专题都包含持续更新的视频条目与社区讨论入口。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="card topic">
+          <div class="status">● 连载中 · 第 5 期</div>
+          <h4>冬训计划：从体能到心态的六周</h4>
+          <p>跟拍三支不同项目队伍在冬季的训练日常，关注教练设计与运动员自我调节，穿插运动康复科普。</p>
+          <ul>
+            <li>第一集：U13 梯队的第一次合练与语言课</li>
+            <li>第二集：田径队的低氧与力量周计划</li>
+            <li>第三集：康复师讲膝踝保护的十个细节</li>
+          </ul>
+          <button class="btn btn-ghost btn-sm" type="button" data-open="submitModal" style="margin-top:auto">参与投稿</button>
+        </article>
+        <article class="card topic">
+          <div class="status">● 已完结 · 共 8 期</div>
+          <h4>一座城市的球场地图</h4>
+          <p>从清晨的社区球场到夜间的商业馆，记录城市里真实的运动场所与在那里发生的故事。</p>
+          <ul>
+            <li>第七期：老厂区改造的五人制球场</li>
+            <li>第八期：江边夜跑道的灯光与补给站</li>
+            <li>番外：球场管理员的二十年</li>
+          </ul>
+        </article>
+        <article class="card topic">
+          <div class="status">● 更新中 · 每周三</div>
+          <h4>战术板：看得懂的比赛分析</h4>
+          <p>用画面标注与数据图表讲清攻防转换、空间利用和临场调整，适合入门与进阶球迷。</p>
+          <ul>
+            <li>高位压迫的三种触发时机</li>
+            <li>篮球挡拆后的错位选择</li>
+            <li>网球接发球的站位微调</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者矩阵 -->
+  <section class="section" id="creators" aria-labelledby="creatorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Creators</div>
+          <h2 id="creatorTitle">创作者矩阵：让专业的人讲专业的事</h2>
+          <p class="sub">他们既是体育从业者，也是白马体育直播社区的长期记录者，内容涵盖战术、训练、装备与影像。</p>
+        </div>
+      </div>
+      <div class="author-row">
+        <article class="card author">
+          <div class="avatar a1">陈</div>
+          <h4>陈序</h4>
+          <div class="field">足球战术 / 解说</div>
+          <div class="nums">作品 128 · 粉丝 26.4万</div>
+          <p>前青训教练，现为平台签约解说与战术作者。擅长把复杂的攻防转换讲成清晰的因果链，代表专题《战术板》累计播放超千万，被多支业余球队用作训练参考。</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-author="陈序">查看主页</button>
+        </article>
+        <article class="card author">
+          <div class="avatar a2">林</div>
+          <h4>林逐风</h4>
+          <div class="field">跑步 / 城市影像</div>
+          <div class="nums">作品 94 · 粉丝 18.7万</div>
+          <p>业余马拉松跑者与影像作者，习惯用固定机位和呼吸声记录长距离奔跑。作品节奏克制、画面干净，多次被城市运动主题活动邀请展映，也常分享自己的配速与恢复经验。</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-author="林逐风">查看主页</button>
+        </article>
+        <article class="card author">
+          <div class="avatar a3">苏</div>
+          <h4>苏小羽</h4>
+          <div class="field">羽毛球教学</div>
+          <div class="nums">作品 156 · 粉丝 21.9万</div>
+          <p>持证羽毛球教练，专注双打轮转与业余球友常见错误纠正。她的视频通常从真实失误回合切入，再给出可直接练习的动作分解，被球友称为“最愿意重复看的教学”。</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-author="苏小羽">查看主页</button>
+        </article>
+        <article class="card author">
+          <div class="avatar a4">许</div>
+          <h4>许南教练</h4>
+          <div class="field">青训 / 亲子成长</div>
+          <div class="nums">作品 72 · 粉丝 12.3万</div>
+          <p>基层足球青训教练，长期记录孩子们的训练与比赛。他强调尊重成长节奏与团队沟通，作品里既有训练细节，也有家长视角的真实困惑，是平台亲子运动内容的重要作者。</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-author="许南教练">查看主页</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section class="section" id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Ranking</div>
+          <h2 id="rankTitle">数据榜单：热度、口碑与新人</h2>
+          <p class="sub">榜单依据完整播放、收藏与社区讨论综合计算，每周更新一次，仅收录官方审核通过的赛事与原创视频。</p>
+        </div>
+      </div>
+      <div class="rank-tabs" role="tablist" aria-label="榜单类型">
+        <button class="rank-tab active" type="button" data-rank="hot" role="tab" aria-selected="true">热度榜</button>
+        <button class="rank-tab" type="button" data-rank="new" role="tab" aria-selected="false">新人榜</button>
+        <button class="rank-tab" type="button" data-rank="praise" role="tab" aria-selected="false">口碑榜</button>
+      </div>
+      <div class="rank-list" id="rankList"></div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="section" id="reviews" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Community</div>
+          <h2 id="reviewTitle">用户口碑：来自观众与创作者的真实反馈</h2>
+          <p class="sub">白马体育直播始终把用户反馈纳入产品迭代，以下评价来自社区长期活跃用户与签约作者。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <article class="card comment">
+          <div class="who"><span class="mini-av">周</span><div><b>周末看球的老周</b><small>注册 3 年 · 足球区</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>最满意的是回放的章节标记，凌晨没看完的比赛，第二天可以只看关键回合，十分钟就能补完，不用来回拖进度条。</p>
+        </article>
+        <article class="card comment">
+          <div class="who"><span class="mini-av">阿</span><div><b>阿凯打野球</b><small>注册 1 年 · 篮球区</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>画质稳定，解说也专业。唯一希望城市联赛的信号能再多一点，我们这边的比赛目前只有决赛有完整回放。</p>
+        </article>
+        <article class="card comment">
+          <div class="who"><span class="mini-av">教</span><div><b>基层教练老范</b><small>注册 2 年 · 青训区</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p class="quote">“战术板系列是我每周训练前必看的内容，讲得清楚，引用也规范，可以直接拿给队员看。”</p>
+        </article>
+        <article class="card comment">
+          <div class="who"><span class="mini-av">小</span><div><b>小羽的球友</b><small>注册 8 个月 · 羽毛球区</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>双打轮转那期我反复看了四遍，按视频里的方法练了两周，比赛失误真的少了。希望多出一些业余水平的分解。</p>
+        </article>
+        <article class="card comment">
+          <div class="who"><span class="mini-av">剪</span><div><b>二创剪辑的阿哲</b><small>签约创作者 · 注册 2 年</small></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>授权流程比较规范，素材标注清楚，这点对做二创的人很重要。如果能把高清素材的下载排期再提前一些就更好了。</p>
+        </article>
+        <article class="card comment">
+          <div class="who"><span class="mini-av">跑</span><div><b>夜跑爱好者小林</b><small>注册 5 个月 · 跑步区</small></div></div>
+          <div class="stars">★★★★★</div>
+          <p>喜欢这里的城市运动纪录，不煽情也不摆拍。看完会想立刻出门跑一圈，这是我留在社区的主要原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作 + FAQ + 投稿 -->
+  <section class="section" id="faq" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Updates &amp; Support</div>
+          <h2 id="newsTitle">企业动态、合作伙伴与帮助中心</h2>
+          <p class="sub">官方发布的内容更新与产品进展会在此汇总，合作与帮助信息同步开放。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:24px">
+        <div>
+          <h3 style="font-size:17px;margin-bottom:14px">企业动态</h3>
+          <div class="news-list">
+            <article class="card news-item">
+              <time>11-26</time>
+              <div><h4>多机位直播系统完成季度升级</h4><p>新增战术全景机位与实时数据叠加，率先应用于足球与篮球赛事，延迟指标进一步优化。</p></div>
+            </article>
+            <article class="card news-item">
+              <time>11-22</time>
+              <div><h4>原创内容基金公布第四季度入选名单</h4><p>共 26 位创作者获得支持，覆盖青训纪录、运动康复与城市球场三个方向。</p></div>
+            </article>
+            <article class="card news-item">
+              <time>11-18</time>
+              <div><h4>社区内容规范更新，明确二创授权流程</h4><p>新增素材标注模板与授权申请入口，创作者可在个人主页直接发起下载与使用申请。</p></div>
+            </article>
+            <article class="card news-item">
+              <time>11-12</time>
+              <div><h4>“我的一次关键失败”主题征集结果公布</h4><p>共收到 318 份投稿，12 件作品进入首页推荐，优秀作品将参与线下展映。</p></div>
+            </article>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:17px;margin-bottom:14px">合作品牌与伙伴</h3>
+          <div class="partner-grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+            <div class="card partner">青野运动<small>EQUIPMENT</small></div>
+            <div class="card partner">赛道数据<small>DATA LAB</small></div>
+            <div class="card partner">城北球馆<small>VENUE</small></div>
+            <div class="card partner">拾光影像<small>PRODUCTION</small></div>
+            <div class="card partner">合川康复<small>RECOVERY</small></div>
+            <div class="card partner">沿江跑团<small>RUN CLUB</small></div>
+          </div>
+          <div class="card submit-band" style="margin-top:16px;grid-template-columns:1fr;padding:22px">
+            <div>
+              <h3 style="font-size:16px;margin-bottom:6px">创作灵感与投稿</h3>
+              <p style="font-size:13px">不知道拍什么？平台的选题库提供赛事复盘、训练教程、装备测评等方向建议，也可直接提交你的脚本。</p>
+            </div>
+            <div class="submit-actions">
+              <button class="btn btn-primary btn-sm" type="button" data-open="submitModal">提交作品</button>
+              <button class="btn btn-ghost btn-sm" type="button" data-open="feedbackModal">反馈问题</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="font-size:17px;margin-bottom:14px">常见问题</h3>
+      <div class="faq">
+        <details open>
+          <summary>白马体育直播的视频需要付费观看吗？</summary>
+          <p>平台大部分赛事回放与原创内容可免费在线观看，部分高峰时段的高码率直播需要登录后观看。所有收费与会员信息都会在播放页明确标注，不设置隐藏扣费。</p>
+        </details>
+        <details>
+          <summary>直播出现卡顿时应该怎么处理？</summary>
+          <p>建议先切换清晰度或刷新页面，确认本地网络状态；若仍无法恢复，可在页面右下角反馈入口提交问题，注明场次与时间，技术团队会据此排查链路。</p>
+        </details>
+        <details>
+          <summary>如何申请使用赛事素材进行二次创作？</summary>
+          <p>登录后进入创作者中心，选择目标视频并提交用途说明，平台会在三个工作日内反馈授权范围与标注要求。未获授权的素材请勿用于商业传播。</p>
+        </details>
+        <details>
+          <summary>我想成为签约创作者，需要什么条件？</summary>
+          <p>需要具备稳定的内容产出能力与明确的专业方向，提交至少三件代表作并完成内容规范培训。通过审核后可获得流量扶持、素材授权与创作激励。</p>
+        </details>
+        <details>
+          <summary>回放视频是否支持下载？</summary>
+          <p>官方发布的精品内容与获得授权的赛事片段支持高清下载，下载入口位于播放页工具栏。下载文件仅限个人学习与已授权的创作用途。</p>
+        </details>
+        <details>
+          <summary>社区评论被删除是什么原因？</summary>
+          <p>涉及人身攻击、地域歧视、赌博导流或未经核实的信息时，评论会被隐藏或删除。如有异议可通过反馈入口提交申诉，运营团队会复核处理。</p>
+        </details>
+        <details>
+          <summary>如何参加平台举办的比赛与挑战活动？</summary>
+          <p>活动期间首页顶部公告条与专题页会开放报名入口，按页面提示填写信息并上传作品即可。评选结果会在企业动态与社区同步公布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:6px"><span class="logo-mark">白</span><span>白马体育直播<small>WHITE HORSE SPORTS</small></span></div>
+        <p class="about">白马体育直播官方网站，专注赛事直播与体育原创视频，持续运营高品质内容生态，为用户提供值得信赖的高清观看体验。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#videos">赛事直播</a></li>
+          <li><a href="#videos">在线观看视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#analysis">企业简介</a></li>
+          <li><a href="#analysis">品牌故事</a></li>
+          <li><a href="#faq">企业动态</a></li>
+          <li><a href="#faq">合作与帮助</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与支持</h4>
+        <ul>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#ranking">数据榜单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button type="button" data-open="feedbackModal" style="background:none;border:0;color:#96adc0;font:inherit;padding:0;font-size:13px">问题反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 白马体育直播 官方网站 · 保留所有权利</span>
+      <span>持续运营中 · 赛事版权与内容授权信息以官方发布为准 · 备案号：示例备案 000000 号</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">作者投稿入口</h3>
+    <p>填写作品信息，内容团队会在三个工作日内与你联系。请确保素材来源合法、已获授权。</p>
+    <label for="subName">创作者昵称</label>
+    <input id="subName" type="text" placeholder="例如：陈序">
+    <label for="subTopic">作品方向</label>
+    <input id="subTopic" type="text" placeholder="例如：战术解析 / 训练教程 / 城市球场纪录">
+    <div class="modal-foot">
+      <button class="btn btn-ghost btn-sm" type="button" data-close>取消</button>
+      <button class="btn btn-primary btn-sm" type="button" id="submitOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">问题反馈</h3>
+    <p>请描述你遇到的问题，包含场次、时间与设备信息，帮助我们更快定位。</p>
+    <label for="fbText">问题描述</label>
+    <textarea id="fbText" rows="4" placeholder="例如：11月26日欧冠直播在第2节出现短暂卡顿"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost btn-sm" type="button" data-close>取消</button>
+      <button class="btn btn-primary btn-sm" type="button" id="fbOk">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorName">
+  <div class="modal">
+    <h3 id="authorName">创作者主页</h3>
+    <p id="authorDesc">这里是创作者的内容简介与作品方向。</p>
+    <div class="modal-foot">
+      <button class="btn btn-ghost btn-sm" type="button" data-close>关闭</button>
+      <button class="btn btn-primary btn-sm" type="button" onclick="document.getElementById('creators').scrollIntoView({behavior:'smooth'})">浏览作者矩阵</button>
+    </div>
+  </div>
+</div>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- 搜索 ---------- */
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var keywordMap = {
+    '足球':['欧战焦点战回放','高位压迫战术板解析'],
+    '篮球':['城市篮球冠军之夜集锦','挡拆错位选择详解'],
+    '网球':['硬地正手发力慢放','接发球站位微调'],
+    '跑步':['马拉松跟拍一镜到底','冬训计划体能篇'],
+    '羽毛球':['双打轮转失误纠正','业余球友步法训练'],
+    '战术':['战术板专题合集','攻防转换三种时机'],
+    '青训':['U13 冬训日记','亲子运动内容合集']
+  };
+  function doSearch(){
+    var q = input.value.trim();
+    if(!q){
+      hint.classList.remove('show');
+      toast('请输入赛事、球队或作者关键词');
+      return;
+    }
+    var found = [];
+    Object.keys(keywordMap).forEach(function(k){
+      if(q.indexOf(k) !== -1 || k.indexOf(q) !== -1){
+        found = found.concat(keywordMap[k]);
+      }
+    });
+    hint.classList.add('show');
+    if(found.length){
+      hint.textContent = '找到 ' + found.length + ' 个相关内容：' + found.slice(0,3).join('、') + ' —— 已在下方视频区为你定位';
+      document.getElementById('videos').scrollIntoView({behavior:'smooth'});
+    }else{
+      hint.textContent = '暂未找到“' + q + '”的匹配内容，可尝试足球、篮球、网球、跑步、羽毛球等关键词';
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var active = !likeBtn.classList.contains('on');
+      likeBtn.classList.toggle('on', active);
+      var n = likeBtn.querySelector('.n');
+      if(n){
+        var base = n.getAttribute('data-base');
+        if(!base){ base = n.textContent; n.setAttribute('data-base', base); }
+        n.textContent = active ? '+' + base : base;
+      }
+      likeBtn.firstChild.textContent = active ? '♥ 已点赞 ' : '♡ 点赞 ';
+      toast(active ? '已完成点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = !saveBtn.classList.contains('saved');
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到「我的片单」' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var url = 'https://example.com/v/' + Math.random().toString(36).slice(2,8);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给球友'); }).catch(function(){ toast('链接已生成，可手动复制分享'); });
+      }else{
+        toast('链接已生成，可手动复制分享');
+      }
+      return;
+    }
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      var m = document.getElementById(opener.getAttribute('data-open'));
+      if(m){ m.classList.add('open'); }
+      return;
+    }
+    if(e.target.closest('[data-close]') || e.target.classList.contains('modal-mask')){
+      var mask = e.target.closest('.modal-mask');
+      if(mask){ mask.classList.remove('open'); }
+      return;
+    }
+    var authorBtn = e.target.closest('[data-author]');
+    if(authorBtn){
+      var name = authorBtn.getAttribute('data-author');
+      var map = {
+        '陈序':'前青训教练，平台签约解说。擅长足球战术解析与攻防转换讲解，代表专题《战术板》。',
+        '林逐风':'业余马拉松跑者与影像作者，作品以固定机位与呼吸声记录长距离奔跑，节奏克制。',
+        '苏小羽':'持证羽毛球教练，专注双打轮转与业余球友错误纠正，教学内容可直接练习。',
+        '许南教练':'基层足球青训教练，记录孩子训练与比赛，强调成长节奏与团队沟通。'
+      };
+      document.getElementById('authorName').textContent = name + ' · 创作者主页';
+      document.getElementById('authorDesc').textContent = map[name] || '该创作者的内容正在整理中。';
+      document.getElementById('authorModal').classList.add('open');
+      return;
+    }
+  });
+
+  /* ---------- 弹窗提交 ---------- */
+  document.getElementById('submitOk').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var topic = document.getElementById('subTopic').value.trim();
+    if(!name || !topic){
+      toast('请填写昵称与作品方向');
+      return;
+    }
+    document.getElementById('submitModal').classList.remove('open');
+    toast('投稿已提交，内容团队将在三个工作日内联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTopic').value = '';
+  });
+  document.getElementById('fbOk').addEventListener('click', function(){
+    var text = document.getElementById('fbText').value.trim();
+    if(!text){
+      toast('请先描述你遇到的问题');
+      return;
+    }
+    document.getElementById('feedbackModal').classList.remove('open');
+    toast('反馈已收到，感谢你帮助平台变得更好');
+    document.getElementById('fbText').value = '';
+  });
+
+  /* ---------- 榜单切换 ---------- */
+  var rankData = {
+    hot:[
+      {t:'欧冠小组赛第5轮：白夜竞技 vs 港湾联队 全场回放', s:'足球 · 陈序 · 多机位完整版', v:'32.6万'},
+      {t:'城市篮球联赛冠军之夜：最后2.4秒三分绝杀', s:'篮球 · 阿凯打野球 · 精剪版', v:'18.2万'},
+      {t:'马拉松赛道跟拍：配速4分30秒的整段呼吸', s:'跑步 · 林逐风 · 一镜到底', v:'14.3万'},
+      {t:'羽毛球双打轮转失误集锦与纠正示范', s:'羽毛球 · 苏小羽 · 教学篇', v:'11.1万'},
+      {t:'女排联赛关键局全景回放：第三局13次平分', s:'排球 · 程一扣 · 战术标注版', v:'9.7万'}
+    ],
+    new:[
+      {t:'U13 梯队冬训日记第一周：体能、语言与团队', s:'青训 · 许南教练 · 新作', v:'7.8万'},
+      {t:'夜间耐力赛车载视角：弯心连过三车', s:'赛车 · 阿哲剪片 · 新作', v:'4.9万'},
+      {t:'硬地网球正手发力慢镜头解析', s:'网球 · 林逐风 · 新作', v:'6.4万'},
+      {t:'康复师讲膝踝保护：业余运动者的十个细节', s:'康复 · 合川康复 · 新作', v:'3.6万'},
+      {t:'老厂区改造的五人制球场：一座城市的球场地图', s:'城市探索 · 拾光影像 · 新作', v:'5.2万'}
+    ],
+    praise:[
+      {t:'战术板：高位压迫的三种触发时机', s:'口碑 9.8 · 足球战术', v:'9.8'},
+      {t:'双打轮转失误纠正与正确跑位示范', s:'口碑 9.7 · 羽毛球教学', v:'9.7'},
+      {t:'马拉松赛道跟拍·整段呼吸节奏', s:'口碑 9.6 · 跑步影像', v:'9.6'},
+      {t:'基层青训观察：孩子需要什么样的训练', s:'口碑 9.5 · 青训访谈', v:'9.5'},
+      {t:'城市球场管理员二十年：一份长期记录', s:'口碑 9.4 · 人物故事', v:'9.4'}
+    ]
+  };
+  var rankList = document.getElementById('rankList');
+  function renderRank(key){
+    var list = rankData[key] || rankData.hot;
+    rankList.innerHTML = '';
+    list.forEach(function(item, i){
+      var d = document.createElement('div');
+      d.className = 'rank-item';
+      d.innerHTML = '<div class="no">' + (i+1) + '</div>' +
+        '<div><h4>' + item.t + '</h4><div class="s">' + item.s + '</div></div>' +
+        '<div class="val">' + item.v + '</div>';
+      rankList.appendChild(d);
+    });
+  }
+  renderRank('hot');
+  document.querySelectorAll('.rank-tab').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.rank-tab').forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      renderRank(btn.getAttribute('data-rank'));
+      toast('已切换榜单');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCounters(){
+    if(done) return;
+    done = true;
+    counters.forEach(function(el){
+      var target = el.getAttribute('data-count');
+      var num = parseFloat(target);
+      var suffix = target.replace(/[0-9.]/g,'');
+      var startTime = null;
+      function step(ts){
+        if(!startTime) startTime = ts;
+        var p = Math.min((ts - startTime) / 1200, 1);
+        var val = Math.floor(num * p);
+        el.textContent = val + suffix;
+        if(p < 1){ requestAnimationFrame(step); }
+        else{ el.textContent = target; }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCounters(); io.disconnect(); } });
+    }, {threshold:.3});
+    var heroStats = document.querySelector('.hero-stats');
+    if(heroStats){ io.observe(heroStats); }
+  }else{
+    runCounters();
+  }
+})();
+</script>
+</body>
+  </html>
